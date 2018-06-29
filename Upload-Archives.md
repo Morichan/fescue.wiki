@@ -1,6 +1,6 @@
 # What's this?
 
-Maven Central Repositoryへのアップロード時に必要なプロセスを記述する。
+Maven Central Repositoryへのアップロード時に必要なプロセスを記述します。
 
 # How to Upload Archives
 
@@ -27,7 +27,7 @@ BUILD SUCCESSFUL in 4m 22s
 18:29:25: Task execution finished 'uploadArchives'.
 ```
 
-`Could not find ...` は気にしなくていい。
+`Could not find ...` は気にしなくても大丈夫です。
 
 
 
@@ -35,8 +35,8 @@ BUILD SUCCESSFUL in 4m 22s
 
 https://oss.sonatype.org/
 
-IDはGitHubと同じ物を利用している。
-パスワードはメモ帳を参照する。
+IDはGitHubと同じ物を利用しています。
+パスワードはメモ帳を参照してください。
 
 
 
@@ -58,5 +58,5 @@ IDはGitHubと同じ物を利用している。
 - Sonatype: https://oss.sonatype.org/content/repositories/releases/io/github/morichan/fescue/
 - Maven: https://repo.maven.apache.org/maven2/io/github/morichan/fescue/
 
-などを参照する。
-Mavenの方は少し反映が遅い。
+などを参照します。
+Mavenの方は少し反映が遅いので気長に待ちましょう。
