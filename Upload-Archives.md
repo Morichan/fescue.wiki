@@ -60,3 +60,11 @@ IDはGitHubと同じ物を利用しています。
 
 などを参照します。
 Mavenの方は少し反映が遅いので気長に待ちましょう。
+
+
+
+# Plus Alfa
+
+https://issues.sonatype.org/browse/OSSRH-40851?filter=-2
+
+このリポジトリをSonatypeで立てた際のIssueです。
