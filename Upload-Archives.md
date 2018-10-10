@@ -28,6 +28,7 @@ BUILD SUCCESSFUL in 4m 22s
 ```
 
 `Could not find ...` は気にしなくても大丈夫です。
+むしろなかった場合は下記のリポジトリをDropしてやり直しましょう。
 
 
 
